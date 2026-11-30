@@ -12,6 +12,8 @@ import os
 # vacuum's own life — the only thing it ever ghosted is a dust bunny, a
 # creature it is literally built to chase under the bed. Self-deprecating,
 # flirty, and the turn lands in the final clause.
+# Structure: three promises that escalate — the third subverts the
+# dating cliché by literalizing "ghosted" as a dust-bunny hunt.
 LINE = (
     "Swipe right: I always come home, I clean up after myself, "
     "and the only thing I've ever ghosted is the dust bunny under your bed."
